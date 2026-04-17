@@ -9,8 +9,8 @@ const transporter=nodemailer.createTransport({
     service:"gmail",
     auth:{
         user:"shivshakti.ss771@gmail.com",
-        // pass:process.env.GOOGLE_APP_PASSWORD
-        pass:"ceykuahwmdwmmyms"
+        pass:process.env.GOOGLE_APP_PASSWORD
+        
 
     }
 })
